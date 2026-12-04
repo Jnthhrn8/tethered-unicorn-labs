@@ -1,74 +1,119 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>jnthhrn8 · OpenPGP public key</title>
-<meta name="description" content="Download and verify the OpenPGP public key for jnthhrn8.">
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TetheredUnicorn · A little magic. A verifiable identity.</title>
+<meta name="description" content="The OpenPGP public key for TetheredUnicorn. Download the certificate and verify its fingerprint.">
+<meta name="theme-color" content="#f5e6fb">
 <link rel="canonical" href="https://tetheredunicorn.com/uni/publickey/"><link rel="icon" href="/assets/favicon.png">
 <style>
-:root{font-family:system-ui,sans-serif;color:#352347;background:#f6edfc;line-height:1.6}*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top right,#d9f5ef,transparent 65%);min-height:100vh}
-header,main,footer{width:min(52rem,calc(100% - 2.5rem));margin:auto}header{padding:2rem 0}header a{font-weight:750;letter-spacing:.06em;text-decoration:none}
-a{color:#63347b;text-underline-offset:.2em}main{padding:2rem 0 4rem}.eyebrow{font-size:.9rem;letter-spacing:.12em;font-weight:700;color:#695373}
-h1{font-size:clamp(2.5rem,8vw,4.5rem);line-height:1.1;margin:.5rem 0 1.5rem}h2{font-size:1.2rem;margin-top:0}.lede{font-size:1.15rem;max-width:40rem}
-.card{background:#fff;border:1px solid #d6bde5;border-radius:1.25rem;padding:clamp(1rem,4vw,2rem);margin:2rem 0;box-shadow:0 12px 30px #7245900c}
-code,pre{font-family:ui-monospace,Consolas,monospace}.fingerprint{font-size:1.15rem;overflow-wrap:anywhere;display:block;margin:1rem 0}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem}.button,button{font:inherit;border:1px solid #b497c4;border-radius:.65rem;padding:.7rem 1rem;background:#63347b;color:white;cursor:pointer;text-decoration:none}button{background:#fff;color:#63347b}
-pre{background:#f6f1fa;border-radius:.7rem;padding:1rem;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem}
-summary{cursor:pointer;font-weight:650}footer{padding:1.5rem 0;border-top:1px solid #d6bde5;color:#695373;font-size:.9rem}:focus-visible{outline:3px solid #287787;outline-offset:4px}
-</style></head><body>
-<header><a href="/">TETHERED UNICORN LABS</a></header>
-<main><p class="eyebrow">OPENPGP IDENTITY</p><h1>jnthhrn8</h1>
-<p class="lede">A public key for verifying signatures and encrypting messages to this identity. No email address is associated with this certificate.</p>
-<section class="card" aria-labelledby="fingerprint-title"><h2 id="fingerprint-title">Verify the fingerprint</h2>
-<code class="fingerprint">77AA 06A3 2BC1 13FF 9CA7 C00F A773 3D6D 48FD 3A34</code>
-<p>Before trusting this key, compare the full fingerprint through a separate channel you already trust.</p>
-<div class="actions"><a class="button" href="jnthhrn8.asc" download>Download public key (.asc)</a><button id="copy" type="button">Copy fingerprint</button></div><p id="copy-status" role="status"></p></section>
-<section class="card"><h2>Import with GnuPG</h2><pre>gpg --fetch-keys https://tetheredunicorn.com/uni/publickey/jnthhrn8.asc
-gpg --fingerprint 77AA06A32BC113FF9CA7C00FA7733D6D48FD3A34</pre><p>This download contains public key material only.</p></section>
-<details class="card"><summary>View the public key</summary><pre>-----BEGIN PGP PUBLIC KEY BLOCK-----
+:root{font-family:ui-rounded,"Segoe UI",system-ui,sans-serif;color:#39234e;background:#f9effb;line-height:1.65}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 10% 30%,#ffdeee 0,transparent 45%),radial-gradient(ellipse at 90% 55%,#d4f5ee 0,transparent 45%),linear-gradient(140deg,#fff2ec,#f1e6ff 55%,#e2f4ff);isolation:isolate}
+a{color:#653580;text-underline-offset:.22em}header,main,footer{width:min(68rem,calc(100% - 2.5rem));margin:auto;position:relative;z-index:2}
+header{padding:1.6rem 0;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:800;letter-spacing:.07em;font-size:.85rem;text-decoration:none}.brand img{width:3rem;height:3rem;object-fit:contain}
+.back{font-size:.9rem}main{padding:1rem 0 4rem}.hero{text-align:center;position:relative;padding:3.5rem 1rem 2rem;overflow:hidden}.eyebrow{font-size:.85rem;letter-spacing:.2em;font-weight:750;color:#724d87}
+h1{font-size:clamp(2rem,6.4vw,4.7rem);letter-spacing:-.055em;line-height:1.15;margin:1rem 0;color:#543069;overflow-wrap:anywhere}
+.tagline{font-size:clamp(1.25rem,3vw,1.8rem);font-weight:550;margin:1rem 0}.lede{font-size:1.05rem;max-width:36rem;margin:1rem auto;color:#654c73}
+.rainbow{width:min(28rem,90%);height:13rem;border-radius:28rem 28rem 0 0;margin:0 auto -9rem;border:1.15rem solid #f7adc9;border-bottom:0;box-shadow:inset 0 1.1rem #ffd8ad,inset 0 2.2rem #fff0b7,inset 0 3.3rem #bfe7d7,inset 0 4.4rem #c2ddf6,inset 0 5.5rem #d8c4ef;opacity:.65;transform:translateY(-1.5rem);position:relative;z-index:-1}
+.hero-mark{width:8rem;height:8rem;object-fit:contain;filter:drop-shadow(0 12px 18px #8956a32a);margin-top:1rem}
+.pill{display:inline-flex;align-items:center;gap:.5rem;background:#ffffffb0;border:1px solid #d9c3e8;border-radius:100px;padding:.35rem .9rem;font-size:.85rem;color:#63417a}
+.key-card{border-radius:1.8rem;padding:2px;background:linear-gradient(110deg,#efa9cc,#ead19e,#b3e1cb,#a8d1f0,#d6b4eb);box-shadow:0 20px 65px #80549b17;margin:1.5rem auto 2rem;max-width:58rem}
+.key-inner{border-radius:calc(1.8rem - 2px);background:linear-gradient(130deg,#fffefef5,#fff9fff5);padding:clamp(1.3rem,4vw,2.8rem)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}h2{font-size:1.25rem;margin:0}.label{font-size:.85rem;color:#755781}.fingerprint{display:block;font-family:ui-monospace,Consolas,monospace;font-size:clamp(1rem,2.2vw,1.35rem);letter-spacing:.04em;line-height:1.9;overflow-wrap:anywhere;padding:1.1rem 0;margin:.5rem 0;border-bottom:1px solid #ecdeef}
+.key-inner p{color:#654c73;max-width:43rem}.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}.button,button{font:inherit;font-weight:650;display:inline-flex;align-items:center;justify-content:center;border:1px solid #bda0ce;border-radius:.9rem;padding:.8rem 1.1rem;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.button{background:linear-gradient(115deg,#f3bfd8,#ded0fa,#bde8e4);color:#422353;box-shadow:0 5px 15px #9465ab16}button{background:#fff;color:#603779}.button:hover,button:hover{transform:translateY(-2px);box-shadow:0 7px 18px #9465ab25}
+#copy-status{min-height:1.5rem;font-size:.9rem;margin:.7rem 0 0}.grid{max-width:58rem;margin:auto;display:grid;grid-template-columns:1.4fr 1fr;gap:1.2rem}.panel{background:#ffffffa8;border:1px solid #ddcde8;border-radius:1.4rem;padding:1.6rem;min-width:0}.panel p{color:#654c73}
+pre{font-family:ui-monospace,Consolas,monospace;font-size:.9rem;white-space:pre-wrap;overflow-wrap:anywhere;background:#f5edf9;border:1px solid #e5d7ed;border-radius:.8rem;padding:1rem}
+details{max-width:58rem;margin:1.2rem auto}summary{cursor:pointer;font-weight:650}details pre{max-height:28rem;overflow:auto}.mini-rainbow{height:.35rem;width:5rem;border-radius:1rem;background:linear-gradient(90deg,#f2aacb,#ffe1a8,#bfe6cc,#b4d8ef,#d7b9ee);margin-bottom:1rem}
+footer{padding:1.5rem 0 2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;font-size:.9rem;color:#72557f}
+.decor{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.sparkle{position:absolute;color:#b97eaa;font-size:1.4rem;animation:twinkle 6s ease-in-out infinite;opacity:.5}.sparkle:nth-child(3n){color:#6caaa4;animation-delay:2s}.sparkle:nth-child(2n){font-size:.8rem;animation-delay:3s}
+.butterfly{position:absolute;width:clamp(3rem,7vw,6rem);height:clamp(3rem,7vw,6rem);color:#d7b0e9;filter:drop-shadow(0 5px 7px #79528c15);animation:float 9s ease-in-out infinite}.butterfly.pink{color:#efaccb;animation-delay:-3s}.butterfly.mint{color:#9cd9cb;animation-delay:-6s}
+.glitter{position:absolute;inset:0;opacity:.4;background-image:radial-gradient(circle,#fff 1px,transparent 1.5px),radial-gradient(circle,#c8a1d5 .7px,transparent 1.2px);background-size:41px 47px,67px 73px;background-position:0 0,23px 19px}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:.75;transform:scale(1.1)}}@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-14px) rotate(8deg)}}
+:focus-visible{outline:3px solid #237b83;outline-offset:5px}
+@media(max-width:650px){header,main,footer{width:calc(100% - 2rem)}.brand{font-size:.7rem;letter-spacing:.03em}.back{font-size:.8rem}.hero{padding:2rem 0 1rem}.grid{grid-template-columns:1fr}.butterfly{opacity:.55}.actions>*{width:100%}.key-inner{padding:1.2rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head><body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><symbol id="butterfly" viewBox="0 0 100 100"><path d="M48 49C15 4-8 24 19 52C-2 85 34 93 49 58C66 94 103 83 80 52C110 22 81 4 52 49Z" fill="currentColor" stroke="#fff" stroke-width="2"/><path d="M49 43Q40 26 33 29M51 43Q60 26 67 29M50 43V68" fill="none" stroke="#78538e" stroke-width="3" stroke-linecap="round"/><path d="M24 34L38 47M77 34L63 47M27 68L39 58M74 68L62 58" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".65"/></symbol></defs></svg>
+<div class="decor" aria-hidden="true"><div class="glitter"></div>
+<svg class="butterfly pink" style="left:5%;top:22%"><use href="#butterfly"/></svg><svg class="butterfly" style="right:5%;top:14%"><use href="#butterfly"/></svg><svg class="butterfly mint" style="right:3%;top:68%"><use href="#butterfly"/></svg>
+<span class="sparkle" style="left:17%;top:11%">✦</span><span class="sparkle" style="left:8%;top:57%">✧</span><span class="sparkle" style="right:18%;top:36%">✦</span><span class="sparkle" style="right:9%;top:85%">✧</span><span class="sparkle" style="left:23%;top:80%">✦</span><span class="sparkle" style="right:33%;top:7%">✧</span>
+</div>
+<header><a class="brand" href="/"><img src="/assets/unicorn-logo.webp" alt="">TETHERED UNICORN LABS</a><a class="back" href="/">Back to the magic</a></header>
+<main>
+<section class="hero"><div class="rainbow" aria-hidden="true"></div><img class="hero-mark" src="/assets/unicorn-logo.webp" alt="">
+<p class="eyebrow">A LITTLE MAGIC. A VERIFIABLE IDENTITY.</p><h1>TetheredUnicorn</h1>
+<p class="tagline">Rainbows outside. Cryptography inside.</p>
+<p class="lede">My public key for encrypted messages and verifiable signatures. A small piece of trust, with a little sparkle.</p><span class="pill">OpenPGP public key · RSA-2048</span></section>
+<section class="key-card" aria-labelledby="fingerprint-title"><div class="key-inner">
+<div class="card-top"><h2 id="fingerprint-title">The fingerprint</h2><span class="label">Same key. A new name.</span></div><code class="fingerprint">77AA 06A3 2BC1 13FF 9CA7 C00F A773 3D6D 48FD 3A34</code>
+<p>Compare this full fingerprint through a separate channel you already trust before relying on the key.</p>
+<div class="actions"><a class="button" href="TetheredUnicorn.asc" download>Download public key (.asc)</a><button id="copy" type="button">Copy fingerprint</button></div><p id="copy-status" role="status"></p>
+</div></section>
+<div class="grid"><section class="panel"><div class="mini-rainbow" aria-hidden="true"></div><h2>A little command-line magic</h2><p>Import the public certificate with GnuPG:</p><pre>gpg --fetch-keys https://tetheredunicorn.com/uni/publickey/TetheredUnicorn.asc
+gpg --fingerprint 77AA06A32BC113FF9CA7C00FA7733D6D48FD3A34</pre></section>
+<section class="panel"><div class="mini-rainbow" aria-hidden="true"></div><h2>Public, on purpose</h2><p>This download contains only the public certificate. The private keys stay on my hardware key.</p><p>Identity: <strong>TetheredUnicorn</strong><br>No email attached.<br>Expires December 1, 2027.</p></section></div>
+<details class="panel"><summary>Peek inside the public certificate</summary><pre>-----BEGIN PGP PUBLIC KEY BLOCK-----
 
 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
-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
-tSqQhmiR8/MEKStDmg2C1ITncZ6pFQ==
-=Lqhz
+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
+DYLUhOdxnqkV
+=4FoU
 -----END PGP PUBLIC KEY BLOCK-----
 </pre></details>
-</main><footer>jnthhrn8 · OpenPGP public-key directory</footer>
-<script>document.getElementById('copy').addEventListener('click',async()=>{const s=document.getElementById('copy-status');try{await navigator.clipboard.writeText('77AA06A32BC113FF9CA7C00FA7733D6D48FD3A34');s.textContent='Fingerprint copied.'}catch{s.textContent='Select the fingerprint above and copy it manually.'}});</script>
+</main><footer><span>TetheredUnicorn · OpenPGP identity</span><span>A little trust. A lot of color.</span></footer>
+<script>document.getElementById('copy').addEventListener('click',async()=>{const s=document.getElementById('copy-status');try{await navigator.clipboard.writeText('77AA06A32BC113FF9CA7C00FA7733D6D48FD3A34');s.textContent='Fingerprint copied. A little trust, ready to share.'}catch{s.textContent='Select the fingerprint above and copy it manually.'}});</script>
 </body></html>
